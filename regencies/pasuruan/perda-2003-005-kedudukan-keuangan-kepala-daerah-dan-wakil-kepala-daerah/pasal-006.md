@@ -1,0 +1,5 @@
+# Pasal 6
+(1) Kepala Daerah dan Wakil Kepala Daerah disediakan masing-masing sebuah rumah jabatan beserta perlengkapan dan biaya pemeliharaan;
+(2) Apabila Kepala Daerah dan Wakil Kepala Daerah berhenti dari jabatannya, rumah jabatan dan barang-barang perlengkapannya diserahkan kembali secara lengkap dalam keadaan baik kepada Pemerintah Daerah tanpa suatu kewajiban dari Pemerintah Daerah.
+Bagian Ketiga
+Saranan Mobilitas
