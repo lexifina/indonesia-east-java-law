@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Kepala desa yang diberhentikan sementara sebagaimana dimaksud dalam Pasal 35 ayat (1) dan Pasal 36, setelah melalui proses peradilan ternyata terbukti tidak bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, paling lama 30 (tiga puluh) hari sejak ditetapkan putusan pengadilan, Kepala Daerah harus merehabilitasi dan/atau mengaktifkan kembali kepala desa yang bersangkutan sampai dengan akhir masa jabatan;
+(2) Apabila kepala desa yang diberhentikan sementara sebagaimana dimaksud pada ayat (1) telah berakhir masa jabatannya Kepala Daerah hanya merehabilitasi kepala desa yang bersangkutan.
