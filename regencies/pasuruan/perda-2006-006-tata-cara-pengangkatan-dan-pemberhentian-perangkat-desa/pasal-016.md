@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Perangkat Desa lainnya yang diberhentikan sementara sebagaimana dimaksud dalam Pasal 14 ayat (1) dan Pasal 15, setelah melalui proses peradilan ternyata terbukti tidak bersalah berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, paling lama 30 (tiga puluh) hari sejak ditetapkan putusan pengadilan, Kepala Desa harus merehabilitasi atau mengaktifkan kembali Perangkat Desa yang bersangkutan sampai dengan akhir masa jabatan;
+(2) Apabila Perangkat Desa lainnya yang diberhentikan sementara sebagaimana dimaksud pada ayat (1) telah berakhir masa jabatannya Kepala Desa hanya merehabilitasi Perangkat Desa lainnya yang bersangkutan
