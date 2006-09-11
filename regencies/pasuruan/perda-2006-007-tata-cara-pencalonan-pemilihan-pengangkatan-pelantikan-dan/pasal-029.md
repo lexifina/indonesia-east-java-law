@@ -1,0 +1,5 @@
+# Pasal 29
+(1) Selambat-lambatnya 30 (tiga puluh) hari setelah diterbitkan Keputusan Bupati, maka Kepala Desa yang bersangkutan mengucapkan sumpah/janji dan dilantik oleh Bupati atau Pejabat lain yang ditunjuk;
+(2) Susunan kata-kata sumpah/janji Kepala Desa dimaksud adalah sebagai berikut :
+“Demi Allah (Tuhan), saya bersumpah/berjanji bahwa saya akan memenuhi kewajiban saya selaku Kepala Desa dengan sebaik-baiknya, sejujur-jujurnya, dan seadil-adilnya; bahwa saya akan selalu taat dalam mengamalkan dan mempertahankan Pancasila sebagai Dasar Negara; dan bahwa saya akan menegakkan kehidupan demokrasi dan Undang-Undang Dasar 1945 serta melaksanakan segala peraturan perundang-undangan dengan selurus-lurusnya yang berlaku bagi Desa, Daerah, dan Negara Kesatuan Republik Indonesia.” (3) Pada saat mengucapkan sumpah/janji dan pelantikan Kepala Desa sebagaimana dimaksud dalam ayat (1) diselenggarakan di pusat Pemerintahan Desa dalam suatu upacara yang dilaksanakan oleh Pemerintah Desa, BPD dan masyarakat Desa yang bersangkutan;
+(4) Setelah mengucapkan sumpah/ janji dan dilantik oleh Bupati, Kepala Desa yang bersangkutan segera melaksanakan serah terima jabatan.
