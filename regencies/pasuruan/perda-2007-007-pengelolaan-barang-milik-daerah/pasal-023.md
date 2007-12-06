@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Penetapan status penggunaan tanah dan/atau bangunan dilakukan dengan ketentuan bahwa tanah dan/atau bangunan tersebut untuk kepentingan penyelenggaraan tugas pokok dan fungsi pengguna barang dan/atau kuasa pengguna barang (2) Pengguna barang dan/atau Kuasa Pengguna Barang wajib menyerahkan tanah dan/atau bangunan yang tidak digunakan sebagaimana dimaksud pada ayat (1) kepada Bupati melalui Pengelola
