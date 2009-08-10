@@ -1,0 +1,27 @@
+# Penjelasan
+PENJELASAN ATAS PERATURAN DAERAH KABUPATEN PASURUAN NOMOR 8 TAHUN 2009
+TENTANG
+PERPUSTAKAAN
+I. PENJELASAN UMUM
+Keberadaan perpustakaan tidak dapat dipisahkan dari peradaban dan budaya umat manusia. Tinggi rendahnya peradaan dan budaya suatu bangsa dapat dilihat dari kondisi perpustakaan yang dimiliki. Hal ini karena ketika manusia mulai menggores dinding gua tempat mereka tinggal, sebenarnya mereka mulai merekam pengetahuan untuk diingat dan disampaikan kepada pihak lain. Mereka menggunakan tanda atau gambar untuk mengekspresikan pikiran dan/atau apa yang dirasakan serta menggunakan tanda-tanda dan gambar tersebut untuk mengkomunikasikannya kepada orang lain.
+Waktu itulah eksistensi dan fungsi perpustakaan mulai disemai. Penemuan mesin cetak, pengembangan teknik rekam, dan teknologi digital yang berbasis teknologi informasi dan komunikasi mempercepat tumbuh kembangnya perpustakaan.
+Pengelolaan perpustakaan menjadi semakin komplek dari situ awal mulai berkembangnya ilmu dan teknik mengelola perpustakaan.
+Perpustakaan sebagai sistim pengelolaan rekaman gagasan pemikiran pengalaman dan pengetahuan umat manusia mempunyai fungsi utama melestarikan hasil budaya umat manusia tersebut, khususnya yang berbentuk dokumen, karya cetak dan karya rekam lainnya.
+Disisi lain perpustakaan berfungsi untuk mendukung sistim pendidikan nasional sebagaimana diatur dengan Undang-undang Nomor 20 Tahun 2003 tentang Sistim Pendidikan Nasional. Perpustakaan merupakan pusat sumber informasi, ilmu pengetahuan, teknologi, kesenian, dan kebudayaan.
+Selain itu perpustakaan bertujuan membangun masyarakat informasi yang inklusif berpusat pada manusia dan berorientasi secara khusus pada pembangunan.
+Setiap orang dapat mencipta mengakses, menggunakan dan berbagi informasi serta pengetahuan hingga memungkinkan setiap individu, komunitas, dan masyarakat luas, menggunakan seluruh potensi untuk pembangunan berkelanjutan yang bertujuan pada peningkatan mutu hidup. Beberapa hasil penelitian menyebutkan bahwa perlu dikembangkan suatu sistim nasional perpustakaan. Sistim itu merupakan wujud kerjasama dan perpaduan dari berbagai jenis perpustakaan demi memampukan institusi perpustakaan menjalankan fungsi utamanya menjadi wahana pembelajaran masyarakat dan demi mempercepat tercapainya tujuan nasional mencerdaskan kehidupan bangsa.
+Sejumlah warga masyarakat telah mengupayakan sendiri pendirian taman bacaan atau perpustakaan demi memenuhi kebutuhan masyarakat atas informasi melalui bahan bacaan yang dapat diakses secara mudah dan murah. Namun upaya sebagian kecil masyarakat ini tidak akan mampu memenuhi kebutuhan masyarakat yang jumlah, variasi, dan intensitasnya jauh lebih besar. Untuk itu pemerintah perlu menyelenggarakan perpustakaan sebagai sarana yang paling demokratis untuk belajar demi memenuhi hak masyarakat untuk memperoleh informasi melalui layanan perpustakaan guna mencerdaskan kehidupan bangsa.
+Dengan adanya Peraturan Daerah ini diharapkan keberadaan perpustakaan benar-benar menjadi wahana pembelajaran rekreasi ilmiah. Selain itu, juga menjadi pedoman bagi pertumbuhan dan perkembangan perpustakaan khususnya di Kabupaten Pasuruan sehingga perpustakaan menjadi bagian hidup keseharian masyarakat wilayah Kabupaten Pasuruan.
+II. PENJELASAN PASAL DEMI PASAL
+Pasal 1
+: Cukup Jelas Pasal 2 ayat (1) huruf a : Cukup Jelas Pasal 2 ayat (1) huruf b : Yang dimaksud dengan mendirikan dan/atau menyelenggarakan perpustakaan adalah masyarakat diperbolehkan mendirikan perpustakaan atas nama pribadi atau kelompok.
+Pasal 2 ayat (1) huruf c : Yang dimaksud dengan masyarakat berperan serta dalam evaluasi terhadap penyelenggaraan perpustakaan adalah dari perpustakaan memberikan lembar pertanyaan kepada pemustaka yang berisi bagaimana :
+- Prasarana dan sarana yang ada, - Kondisi/lingkungan perpustakaan - Pelayanan yang dilakukan oleh petugas perpustakaan kepada pemustaka - Keamanan dan kebersihan perpustakaan Pasal 2 ayat (2) dan (3) : Cukup Jelas Pasal 3 huruf a : Cukup Jelas Pasal 2 huruf b : Yang dimaksud dengan naskah kuno adalah berisi warisan budaya karya intelektual bangsa indonesia yang sangat berharga dan hingga saat ini masih tersebar di masyarakat dan untuk melestarikannya perlu peran serta pemerintah Pasal 2 huruf c, d dan e : Cukup Jelas Pasal 4 s/d 8 : Cukup Jelas Pasal 9 ayat (1) : Cukup jelas Pasal 6 ayat (2) : Yang dimaksud penyelenggaraan perpustakaan dikelola berdasarkan standar nasional perpustakaan adalah standar Koleksi, sarana dan prasarana, pelayanan, tenaga, penyelenggaraan dan pengelolaan digunakan sebagai acuan pengembangan perpustakaan.
+Pasal 10
+: Cukup Jelas Pasal 11 ayat (1) : Yang dimaksud dengan tenaga teknis perpustakaan adalah tenaga Non-Pustakawan yang secara teknis mendukung pelaksanaan fungsi perpustakaan, misalnya tenaga teknis komputer dan tenaga teknis ketatausahaan.
+Pasal 10 ayat (2) s/d (4) : Cukup Jelas Pasal 12 s/d 13 : Cukup Jelas Pasal 14 ayat (1) : Yang dimaksud kerjasama pihak lain adalah dalam hal penyediaan sarana dan prasarana fasilitas perpustakaan lainnya, Pemerintah Daerah dapat berkerjasama dengan pihak swasta (perusahaan/ perorangan).
+Pasal 13 ayat (2) : Cukup Jelas
+Pasal 15
+: Peran serta masyarakat dalam pembentukan, penyelenggaraan, pengelolaan dan pengembangan perpustakaan dilakukan dengan mekanisme penyampaian aspirasi/masukan, pendapat dan usulan melalui kotak saran/pengaduan.
+Pasal 16 s/d 24 : Cukup Jelas
+TAMBAHAN LEMBARAN DAERAH KABUPATEN PASURUAN NOMOR 216
