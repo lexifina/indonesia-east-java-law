@@ -1,0 +1,10 @@
+# Pasal 15
+(1) Struktur dan besarnya tarif retribusi ditetapkan berdasarkan jenis penyelengaraan angkutan;
+(2) Besarnya tarif retribusi ditetapkan sebagai berikut :
+a. Izin Usaha Angkutan dikenakan retribusi sebesar Rp. 50.000,- / 5 (lima) tahun sekali untuk atas nama perorangan dan retribusi sebesar Rp. 100.000,- / 5 (lima) tahun sekali untuk atas nama perusahaan angkutan umum;
+b. Izin Trayek dan Izin Operasi Angkutan Umum dikenakan retribusi :
+1. Retribusi Izin Trayek Angkutan Perdesaan a) Mobil Bus (29 tempat duduk keatas) dikenakan retribusi sebesar Rp. 200.000,- / 5 (lima) tahun sekali b) Mobil Bus (15-28 tempat duduk) dikenakan retribusi sebesar Rp. 200.000,- / 5 (lima) tahun sekali c) Mobil Bus (10-15 tempat duduk) dikenakan retribusi sebesar Rp. 150.000,- / 5 (lima) tahun sekali d) Mobil Penumpang (1-9 tempat duduk) dikenakan retribusi sebesar Rp. 100.000,- / 5 (lima) tahun sekali 2. Retribusi Izin Operasi Angkutan Antar Jemput Karyawan a) Mobil Bus (29 tempat duduk keatas) dikenakan retribusi sebesar Rp. 350.000,- / 5 (lima) tahun sekali b) Mobil Bus (15-28 tempat duduk) dikenakan retribusi sebesar Rp. 350.000,- / 5 (lima) tahun sekali c) Mobil Bus (10-15 tempat duduk) dikenakan retribusi sebesar Rp. 200.000,- / 5 (lima) tahun sekali d) Mobil Penumpang (1-9 tempat duduk) dikenakan retribusi sebesar Rp. 150.000,- / 5 (lima) tahun sekali 3. Retribusi Izin Operasi Angkutan Antar Jemput Sekolah a) Mobil Bus (10-15 tempat duduk) dikenakan retribusi sebesar Rp. 150.000,- / 5 (lima) tahun sekali b) Mobil Penumpang (1-9 tempat duduk) dikenakan retribusi sebesar Rp. 100.000,- / 5 (lima) tahun sekali 4. Retribusi Izin Operasi Angkutan TAXI dikenakan retribusi sebesar Rp. 1.000.000,- / 5 (lima) tahun sekali c. Surat Izin Rusak atau Hilang dikenakan biaya penggantian sebesar Rp.
+25.000,- apabila Izin Hilang dan sebesar Rp. 5.000,- apabila Izin Rusak.
+(3) Pemungutan retribusi dilakukan oleh Dinas dan disetorkan ke Kas Daerah sesuai dengan Peraturan Perundang-undangan;
+Bagian Keenam
+Wilayah Pemungutan
