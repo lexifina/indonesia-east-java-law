@@ -1,0 +1,2 @@
+# Pasal 12
+Upaya pencegahan HIV dan AIDS, dilaksanakan dengan berpedoman pada prinsip-prinsip dasar yang digariskan dalam Strategi Nasional dan Rencana Strategi KPA dengan memperhatikan nilai-nilai agama dan budaya/ norma kemasyarakatan, memperkokoh ketahanan dan kesejahteraan keluarga, meningkatkan perilaku dan gaya hidup sehat dan bertanggung jawab, menghormati harkat dan martabat ODHA dan keluarganya serta mempertahankan keadilan dan kesetaraan gender.
