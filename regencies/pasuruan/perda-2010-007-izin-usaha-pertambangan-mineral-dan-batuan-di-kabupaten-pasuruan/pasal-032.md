@@ -1,0 +1,4 @@
+# Pasal 32
+(1) Setiap pemegang IUP wajib menyerahkan rencana reklamasi dan rencana pasca tambang pada saat mengajukan permohonan IUP Operasi Produksi.
+(2) Setiap pemegang IUP wajib menyediakan dana jaminan reklamasi dan dana jaminan pasca tambang serta Pajak Mineral Bukan Logam dan Batuan (3) Pelaksanaan reklamasi dan kegiatan pasca tambang dilakukan sesuai dengan peruntukan lahan pascatambang;
+(4) Ketentuan mengenai dana jaminan reklamasi dan dana jaminan pasca tambang serta Pajak Mineral Bukan Logam dan Batuan sebagaimana dimaksud ayat (2), yang meliputi besaran, tata cara penyetoran dan pencairan serta pelaporan penggunaannya, lebih lanjut diatur dengan Peraturan Kepala Daerah (5) Peruntukan lahan pasca tambang sebagaimana dimaksud pada ayat 3 (tiga) dicantumkan dalam perjanjian penggunaan tanah antara pemegang IUP dengan pemegang hak atas tanah dan atau peruntukan ruang yang ditetapkan Pemerintah Daerah;
