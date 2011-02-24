@@ -1,0 +1,3 @@
+# Pasal 75
+(1) Dalam rangka membantu masyarakat di daerah rawan bencana guna menurunkan ketegangan, serta memulihkan kondisi social kehidupan masyarakat, Pemerintah Daerah melaksanakan kegiatan rekonsiliasi melalui upaya-upaya mediasi persuasive dengan melibatkan tokoh masyarakat dengan tetap memperhatikan situasi, kondisi, dan karakter serta budaya masyarakat setempat dan menjunjung rasa keadilan;
+(2) Pelaksanaan kegiatan rekonsiliasi sebagaimana dimaksud pada ayat (1) dilaksanakan oleh instansi/ lembaga terkait secara terkoordinasi dengan BPBD, sesuai kewenangan berdasarkan ketentuan peraturan perundang-undangan.

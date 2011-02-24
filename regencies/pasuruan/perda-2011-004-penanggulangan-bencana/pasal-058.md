@@ -1,0 +1,3 @@
+# Pasal 58
+(1) Pembangunan kembali prasarana dan sarana sebagaimana dimaksud pada Pasal 56 ayat (1) huruf a, merupakan kegiatan fisik pembangunan baru prasarana dan sarana untuk memenuhi kebutuhan kegiatan ekonomi, sosial dan budaya dengan memperhatikan Peraturan Daerah Kabupaten Pasuruan yang mengatur Rencana Tata Ruang Wilayah (RTRW) Kabupaten Pasuruan;
+(2) Pembangunan kembali prasarana dan sarana sebagaimana dimaksud pada ayat (1) harus berdasarkan perencanaan teknis dengan memperhatikan masukan dari instansi/ lembaga terkait, pemerintah daerah setempat dan aspirasi masyarakat daerah bencana.
