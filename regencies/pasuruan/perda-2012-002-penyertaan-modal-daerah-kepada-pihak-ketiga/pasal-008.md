@@ -1,0 +1,7 @@
+# Pasal 8
+(1) Penyertaan Modal Daerah sampai dengan tahun anggaran 2011 sebesar Rp. 12.658.423.841,00 ( dua belas milyar enam ratus lima puluh delapan juta empat ratus dua puluh tiga ribu delapan ratus empat puluh satu rupiah ) dengan rincian sebagai berikut :
+PT.Bank Jatim ............................... Rp 3.110.000.000,00 PT.BPR Mina Mandiri ................... Rp 2. 650.000.000,00 PT.BPR Jatim ............................... Rp 60.000.000,00 PDAM ........................................... Rp 1 8.838.423.841,00 Jumlah ........................................... Rp 12.658.423.841,00 (2) Pemerintah Daerah akan menambah Penyertaan Modal Daerah pada pihak ke tiga sebesar Rp. 14.599.227.500,00 ( empat belas milyar lima ratus sembilan puluh sembilan juta dua ratus dua puluh tujuh ribu lima ratus rupiah ) dengan perincian sebagai berikut :
+PT.Bank Jatim ............................... Rp 10.000.000.000,00 PT.BPR Mina Mandiri ................... Rp 1.750.000.000,00 PDAM ........................................... Rp 1 1.849.227.500,00 PT. Pasuruan Migas ....................... Rp 1 1.000.000.000,00 Jumlah ........................................... Rp 14.599.227.500,00 (3) Pengalokasian Anggaran Penyertaan Modal Daerah sebagaimana dimaksud pada ayat (2) akan dialokasikan pada APBD paling lambat sampai dengan tahun anggaran 2013 dengan memperhatikan kemampuan keuangan daerah.
+(4) Penempatan Penyertaan Modal Daerah sebagaimana dimaksud pada ayat (1) tidak termasuk deviden
+Bagian Ketiga
+Tata Cara
