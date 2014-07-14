@@ -1,0 +1,5 @@
+# Pasal 20
+(1) Penetapan rencana kebijakan pengaturan penggunaan Jaringan Jalan dan gerakan lalu lintas sebagaimana dimaksud dalam Pasal 4 huruf i bertujuan untuk menetapkan rencana kebijakan pengaturan penggunaan Jaringan Jalan dan gerakan lalu lintas dari aspek penyediaan prasarana jalan, perlengkapan jalan, dan optimalisasi manajemen operasional.
+(2) Untuk melaksanakan kegiatan penyusunan rencana kebijakan pengaturan penggunaan Jaringan Jalan dan gerakan lalu lintas, Dinas menetapkan skala prioritas penggunaan Jaringan Jalan dan gerakan lalu lintas pada ruas-ruas jalan tertentu berdasarkan bobot permasalahan lalu lintas yang terjadi yang ditetapkan dalam jangka pendek, jangka menengah, dan jangka panjang.
+(3) Penyusunan rencana kebijakan pengaturan penggunaan Jaringan Jalan dan gerakan lalu lintas dilaksanakan 1 (satu) tahun sekali.
+(4) Dalam hal terjadi perubahan tata guna lahan, perubahan arus lalu lintas, dan/atau keadaan tertentu, rencana kebijakan sebagaimana dimaksud pada ayat (3) dapat diubah.
