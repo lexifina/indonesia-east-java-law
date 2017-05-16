@@ -1,0 +1,6 @@
+# Pasal 83
+(1) Kawasan rawan letusan gunung berapi merupakan kawasan yang terletak disekitar kawah atau kaldera dan/atau berpotensi terlanda awan panas, aliran lava, aliran lahar, lontaran atau guguran batu pijar dan/atau aliran gas beracun.
+(2) Kawasan rawan letusan gunung berapi meliputi : Kecamatan Tutur, Kecamatan Tosari, Kecamatan Puspo, Kecamatan Prigen, Kecamatan Lumbang dan Kecamatan Purwodadi.
+(3) Penyelenggaraan bangunan gedung di kawasan rawan letusan gunung berapi sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan sesuai ketentuan dalam RTRW, RDTR, peraturan zonasi dan/atau penetapan dari instansi yang berwenang lainnya.
+(4) Dalam hal ketentuan sebagaimana dimaksud pada ayat (3) belum ditetapkan, Pemerintah Daerah dapat mengatur mengenai peryaratan penyelenggaraan bangunan gedung di kawasan rawan letusan gunung berapi dalam peraturan Bupati.
+(5) Penyelenggaraan bangunan gedung di kawasan rawan letusan gunung berapi sebagaimana dimaksud pada ayat (1) harus memiliki rekayasa teknis tertentu yang mampu mengantisipasi keselamatan penghuni secara sementara dari bahaya awan panas, aliran lava, aliran lahar lontaran atau guguran batu pijar dan/atau aliran gas beracun.
