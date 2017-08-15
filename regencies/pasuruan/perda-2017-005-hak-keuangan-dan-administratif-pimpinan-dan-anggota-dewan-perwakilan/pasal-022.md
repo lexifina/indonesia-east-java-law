@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Rumah negara dan perlengkapannya serta kendaraan dinas jabatan yang disediakan sebagaimana dimaksud dalam Pasal 20 tidak dapat disewabelikan, digunausahakan, dipindahtangankan, dan/atau diubah status hukumnya.
+(2) Struktur dan bentuk bangunan rumah negara yang disediakan sebagaimana dimaksud pada ayat (1) tidak dapat diubah.
