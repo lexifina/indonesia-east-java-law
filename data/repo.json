@@ -1,0 +1,17 @@
+{
+ "country": "ID-JI",
+ "name": "East Java (Indonesia)",
+ "tz": "Asia/Jakarta",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Jawa Timur",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "pasuruan",
+   "folder": "regencies/pasuruan",
+   "name": "Kabupaten Pasuruan",
+   "code": "ID-JI-PASURUAN",
+   "source": "jdih.pasuruankab.go.id"
+  }
+ ]
+}
