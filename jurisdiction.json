@@ -1,0 +1,8 @@
+{
+  "path": "id-ji",
+  "code": "ID-JI",
+  "name": "East Java (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-east-java-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Jawa Timur, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}
